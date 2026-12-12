@@ -11,6 +11,15 @@
   </url>
   
   <url>
+    <loc>http://oilbeater.com/2025/04/14/deepseek-mla/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://oilbeater.com/2025/04/23/surpass-openshift/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -101,6 +110,15 @@
   </url>
   
   <url>
+    <loc>http://oilbeater.com/2026/01/11/weekly-4/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://oilbeater.com/2025/12/29/weekly-3/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -119,7 +137,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2026/01/11/weekly-4/</loc>
+    <loc>http://oilbeater.com/2026/03/15/kidney-stones/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -128,7 +146,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2026/03/15/kidney-stones/</loc>
+    <loc>http://oilbeater.com/2026/06/12/deepseek-sparse-attention/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -155,7 +173,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2026/06/12/deepseek-sparse-attention/</loc>
+    <loc>http://oilbeater.com/2026/07/28/whyleavealauda/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -173,15 +191,6 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2026/07/28/whyleavealauda/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://oilbeater.com/about/index.html</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -191,7 +200,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2023/05/19/memory-with-haochen/</loc>
+    <loc>http://oilbeater.com/2023/02/19/2023-weekly-1/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -200,7 +209,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2023/07/19/pre-alloc-slice-for-golang/</loc>
+    <loc>http://oilbeater.com/2023/02/26/2023-Weekly-2/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -218,7 +227,34 @@
   </url>
   
   <url>
+    <loc>http://oilbeater.com/2023/07/19/pre-alloc-slice-for-golang/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/2023/05/19/memory-with-haochen/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://oilbeater.com/2023/07/24/big-tcp/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/2023/07/27/local-cpu-llm/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -246,15 +282,6 @@
   
   <url>
     <loc>http://oilbeater.com/2024/02/22/minikube-vs-kind-vs-k3d/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/2023/07/27/local-cpu-llm/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -344,15 +371,6 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2025/04/06/llama-4-chaos/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://oilbeater.com/2025/03/29/deepseek-moe/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -362,7 +380,43 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2025/04/14/deepseek-mla/</loc>
+    <loc>http://oilbeater.com/2025/04/06/llama-4-chaos/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/2014/09/08/linux-performance-tools/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/2014/06/28/what-is-docker/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/2014/09/14/linux-performance-tools-2/</loc>
+    
+    <lastmod>2026-12-12</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/2014/11/11/docker-libcontainer-reading/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -389,7 +443,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2014/11/11/docker-libcontainer-reading/</loc>
+    <loc>http://oilbeater.com/2015/05/15/whyleaveali/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -399,15 +453,6 @@
   
   <url>
     <loc>http://oilbeater.com/2015/03/22/recovery-services/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/2015/05/15/whyleaveali/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -452,7 +497,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2016/10/07/do-we-need-qa/</loc>
+    <loc>http://oilbeater.com/2016/10/23/god-is-a-coder/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -461,7 +506,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2016/10/23/god-is-a-coder/</loc>
+    <loc>http://oilbeater.com/2016/10/07/do-we-need-qa/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -497,15 +542,6 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2016/12/11/westworld-and-frued/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://oilbeater.com/2016/12/18/consist-hash/</loc>
     
     <lastmod>2026-12-12</lastmod>
@@ -515,7 +551,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2023/01/15/how-remote-coding-improve-productivity/</loc>
+    <loc>http://oilbeater.com/2016/12/11/westworld-and-frued/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -533,16 +569,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2023/02/19/2023-weekly-1/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/2023/02/26/2023-Weekly-2/</loc>
+    <loc>http://oilbeater.com/2023/01/15/how-remote-coding-improve-productivity/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -596,7 +623,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2012/06/29/the-secret-of-os-startup/</loc>
+    <loc>http://oilbeater.com/2012/06/12/stackoverflow-and-heapoverflow/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -605,7 +632,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2012/06/12/stackoverflow-and-heapoverflow/</loc>
+    <loc>http://oilbeater.com/2012/06/29/the-secret-of-os-startup/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -623,7 +650,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2012/08/21/VS2008-compile-qtwebkit/</loc>
+    <loc>http://oilbeater.com/2012/09/09/impressions-of-hangzhou/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -632,7 +659,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2012/09/09/impressions-of-hangzhou/</loc>
+    <loc>http://oilbeater.com/2012/08/21/VS2008-compile-qtwebkit/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -686,7 +713,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2013/06/11/ruby_on_rail_from_scratch/</loc>
+    <loc>http://oilbeater.com/2013/05/19/interview/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -695,7 +722,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2013/05/19/interview/</loc>
+    <loc>http://oilbeater.com/2013/06/11/ruby_on_rail_from_scratch/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -731,7 +758,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2014/03/16/the-setup-of-bigdata-race/</loc>
+    <loc>http://oilbeater.com/2014/02/10/the-summary-of-2013/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -740,7 +767,7 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/2014/02/10/the-summary-of-2013/</loc>
+    <loc>http://oilbeater.com/2014/03/16/the-setup-of-bigdata-race/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -795,33 +822,6 @@
   
   <url>
     <loc>http://oilbeater.com/2014/06/13/why-you-should-care-about-docker/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/2014/06/28/what-is-docker/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/2014/09/08/linux-performance-tools/</loc>
-    
-    <lastmod>2026-12-12</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/2014/09/14/linux-performance-tools-2/</loc>
     
     <lastmod>2026-12-12</lastmod>
     
@@ -958,14 +958,14 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/tags/bigdata/</loc>
+    <loc>http://oilbeater.com/tags/%E6%80%BB%E7%BB%93/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://oilbeater.com/tags/%E6%80%BB%E7%BB%93/</loc>
+    <loc>http://oilbeater.com/tags/bigdata/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1147,20 +1147,6 @@
   </url>
   
   <url>
-    <loc>http://oilbeater.com/tags/kubernetes/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://oilbeater.com/tags/ci/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>http://oilbeater.com/tags/llama/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -1169,6 +1155,20 @@
   
   <url>
     <loc>http://oilbeater.com/tags/AI/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/tags/kubernetes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://oilbeater.com/tags/ci/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
