@@ -3,19 +3,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="<%= config.keywords %>" />
   <meta name="author" content="<%= config.author %>" />
-  <meta name="description" content="<%= config.description %>" />
+  <%
+    var siteUrl = (config.url || 'https://oilbeater.com').replace(/\/+$/, '');
+    var pageUrl = (page.permalink || full_url_for(page.path || '')).replace(/index\.html$/, '');
+    var ogTitle = page.title ? (page.title + ' | ' + config.title) : config.title;
+    var ogType = is_post() ? 'article' : 'website';
+    var rawDesc = page.description
+      || (page.excerpt ? strip_html(page.excerpt) : '')
+      || (is_post() && page.content ? strip_html(page.content) : '')
+      || config.description
+      || config.title;
+    var metaDesc = truncate(rawDesc.replace(/\s+/g, ' ').trim(), { length: 160 });
 
-  <meta name="twitter:card" content="summary">
+    var defaultImage = (theme.avatar && theme.avatar.author_photo) ? theme.avatar.author_photo : '/images/oilbeater.png';
+    var ogImage = page.cover || page.image || '';
+    var hasCustomImage = Boolean(ogImage);
+    if (!ogImage && is_post() && page.content) {
+      var imgMatch = page.content.match(/<img[^>]+src=["']([^"']+)["']/i);
+      if (imgMatch && imgMatch[1]) {
+        ogImage = imgMatch[1];
+        hasCustomImage = true;
+      }
+    }
+    if (!ogImage) {
+      ogImage = defaultImage;
+    }
+    if (/^\/\//.test(ogImage)) {
+      ogImage = 'https:' + ogImage;
+    } else if (!/^https?:\/\//i.test(ogImage)) {
+      ogImage = siteUrl + '/' + ogImage.replace(/^(\/?\.\.\/)+/, '').replace(/^\/+/, '');
+    }
+    var ogLocale = (config.language || 'zh-CN').replace('-', '_');
+  %>
+  <meta name="description" content="<%= metaDesc %>" />
+  <link rel="canonical" href="<%= pageUrl %>" />
+
+  <meta name="twitter:card" content="<%= hasCustomImage ? 'summary_large_image' : 'summary' %>" />
   <meta name="twitter:site" content="<%= config.title %>" />
-  <meta name="twitter:creator" content="@Oilbeater">
-  <meta name="twitter:title" content="<%= page.title %> | <%= config.title%>" />
-  <meta name="twitter:description" content="<%= page.description %>" />
+  <meta name="twitter:creator" content="@Oilbeater" />
+  <meta name="twitter:title" content="<%= ogTitle %>" />
+  <meta name="twitter:description" content="<%= metaDesc %>" />
+  <meta name="twitter:image" content="<%= ogImage %>" />
 
-  <meta property="og:site_name" content="<%= config.title %>">
-  <meta property="og:title" content="<%= page.title %> | <%= config.title %>" />
-  <meta property="og:type" content="article" />
-  <meta property="og:locale" content="<%= config.language %>" />
-  <meta property="og:description" content="<%= page.description %>" />
+  <meta property="og:site_name" content="<%= config.title %>" />
+  <meta property="og:title" content="<%= ogTitle %>" />
+  <meta property="og:type" content="<%= ogType %>" />
+  <meta property="og:url" content="<%= pageUrl %>" />
+  <meta property="og:locale" content="<%= ogLocale %>" />
+  <meta property="og:description" content="<%= metaDesc %>" />
+  <meta property="og:image" content="<%= ogImage %>" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   

@@ -5,7 +5,7 @@
 # Site
 title: Oilbeater 的自习室 
 subtitle: ''
-description: ''
+description: 'Oilbeater 的自习室，关注 AI Infra、云原生、网络、性能、新技术和新产品。'
 keywords:
 author: Oilbeater
 language: zh-CN
@@ -16,7 +16,7 @@ sitemap:
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://oilbeater.com
+url: https://oilbeater.com
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
