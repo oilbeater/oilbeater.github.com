@@ -11,11 +11,12 @@
   <link rel="canonical" href="https://oilbeater.com/2023/07/19/pre-alloc-slice-for-golang/" />
 
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater" />
+  <meta name="twitter:site" content="@liumengxinfly" />
+  <meta name="twitter:creator" content="@liumengxinfly" />
   <meta name="twitter:title" content="Golang 中预分配 slice 内存对性能的影响 | Oilbeater 的自习室" />
   <meta name="twitter:description" content="Slice 内存分配理论基础 定量测量 Lint 工具 prealloc 总结 在我代码 review 的过程中经常会关注代码里 slice 的初始化是否分配了预期的内存空间，也就是凡是 var init []int64 的我都会要求尽可能改成 init := make([]int64, 0, length) 格..." />
-  <meta name="twitter:image" content="https://oilbeater.com/images/oilbeater.png" />
+  <meta name="twitter:image" content="https://oilbeater.com/images/og-default.jpg" />
+  <meta name="twitter:image:alt" content="Golang 中预分配 slice 内存对性能的影响 | Oilbeater 的自习室" />
 
   <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="Golang 中预分配 slice 内存对性能的影响 | Oilbeater 的自习室" />
@@ -23,7 +24,13 @@
   <meta property="og:url" content="https://oilbeater.com/2023/07/19/pre-alloc-slice-for-golang/" />
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:description" content="Slice 内存分配理论基础 定量测量 Lint 工具 prealloc 总结 在我代码 review 的过程中经常会关注代码里 slice 的初始化是否分配了预期的内存空间，也就是凡是 var init []int64 的我都会要求尽可能改成 init := make([]int64, 0, length) 格..." />
-  <meta property="og:image" content="https://oilbeater.com/images/oilbeater.png" />
+  <meta property="og:image" content="https://oilbeater.com/images/og-default.jpg" />
+  <meta property="og:image:alt" content="Golang 中预分配 slice 内存对性能的影响 | Oilbeater 的自习室" />
+  
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="460" />
+  <meta property="og:image:height" content="460" />
+  
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
