@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="看了下 DeepSeek OCR 2 的论文，以我二把刀的知识分析一下。 这次是一个视觉模型编码器架构上的创新，主流的视觉模型编码器的方式是把图片分成一个个小块，变成一个个 token，然后按照从左上到右下逐行扫描的顺序一个个输入给模型。这其实和现在的 LLM 工作原理很像，只不过 LLM 是一串文本的 toke..." />
+  <link rel="canonical" href="https://oilbeater.com/2026/01/27/deepseek-ocr-2/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="DeepSeek OCR 2 —— 一个新的视觉模型架构 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="看了下 DeepSeek OCR 2 的论文，以我二把刀的知识分析一下。 这次是一个视觉模型编码器架构上的创新，主流的视觉模型编码器的方式是把图片分成一个个小块，变成一个个 token，然后按照从左上到右下逐行扫描的顺序一个个输入给模型。这其实和现在的 LLM 工作原理很像，只不过 LLM 是一串文本的 toke..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/oilbeater.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="DeepSeek OCR 2 —— 一个新的视觉模型架构 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2026/01/27/deepseek-ocr-2/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="看了下 DeepSeek OCR 2 的论文，以我二把刀的知识分析一下。 这次是一个视觉模型编码器架构上的创新，主流的视觉模型编码器的方式是把图片分成一个个小块，变成一个个 token，然后按照从左上到右下逐行扫描的顺序一个个输入给模型。这其实和现在的 LLM 工作原理很像，只不过 LLM 是一串文本的 toke..." />
+  <meta property="og:image" content="https://oilbeater.com/images/oilbeater.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -614,12 +619,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + DeepSeek%20OCR%202%20%E2%80%94%E2%80%94%20%E4%B8%80%E4%B8%AA%E6%96%B0%E7%9A%84%E8%A7%86%E8%A7%89%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84 + '&url=' + http%3A%2F%2Foilbeater.com%2F2026%2F01%2F27%2Fdeepseek-ocr-2%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + DeepSeek%20OCR%202%20%E2%80%94%E2%80%94%20%E4%B8%80%E4%B8%AA%E6%96%B0%E7%9A%84%E8%A7%86%E8%A7%89%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84 + '&url=' + https%3A%2F%2Foilbeater.com%2F2026%2F01%2F27%2Fdeepseek-ocr-2%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2026/01/27/deepseek-ocr-2/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2026/01/27/deepseek-ocr-2/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

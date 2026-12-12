@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="在 KubeVirt v1.4 的新版本里将 Network Binding Plugin 提升到了 Beta，提供了一种新的扩展 KubeVirt 网络的方式。虽然名义上是为了扩展网络的能力，但实际上从实现上来看，这个机制能做的事情远不止网络，所有和 libvirt domain xml 相关的变更都可以通过这..." />
+  <link rel="canonical" href="https://oilbeater.com/2025/01/12/kubevirt-network-binding/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="从 Network Binding Plugin 看 KubeVirt 的扩展方式 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="在 KubeVirt v1.4 的新版本里将 Network Binding Plugin 提升到了 Beta，提供了一种新的扩展 KubeVirt 网络的方式。虽然名义上是为了扩展网络的能力，但实际上从实现上来看，这个机制能做的事情远不止网络，所有和 libvirt domain xml 相关的变更都可以通过这..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/kubevirt-networking-tradition.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="从 Network Binding Plugin 看 KubeVirt 的扩展方式 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2025/01/12/kubevirt-network-binding/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="在 KubeVirt v1.4 的新版本里将 Network Binding Plugin 提升到了 Beta，提供了一种新的扩展 KubeVirt 网络的方式。虽然名义上是为了扩展网络的能力，但实际上从实现上来看，这个机制能做的事情远不止网络，所有和 libvirt domain xml 相关的变更都可以通过这..." />
+  <meta property="og:image" content="https://oilbeater.com/images/kubevirt-networking-tradition.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -644,12 +649,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E4%BB%8E%20Network%20Binding%20Plugin%20%E7%9C%8B%20KubeVirt%20%E7%9A%84%E6%89%A9%E5%B1%95%E6%96%B9%E5%BC%8F + '&url=' + http%3A%2F%2Foilbeater.com%2F2025%2F01%2F12%2Fkubevirt-network-binding%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E4%BB%8E%20Network%20Binding%20Plugin%20%E7%9C%8B%20KubeVirt%20%E7%9A%84%E6%89%A9%E5%B1%95%E6%96%B9%E5%BC%8F + '&url=' + https%3A%2F%2Foilbeater.com%2F2025%2F01%2F12%2Fkubevirt-network-binding%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2025/01/12/kubevirt-network-binding/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2025/01/12/kubevirt-network-binding/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

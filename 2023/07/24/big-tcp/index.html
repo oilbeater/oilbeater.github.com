@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="在翻 Cilium Release Blog 时发现了一个叫 Big TCP 的内核技术，这个技术今年 2 月左右刚被合并到内核。看介绍是专门为 100Gbit 以上的高速网络设计的，在将吞吐量提升 50% 的时候还能大幅降低延迟，于是就去了解了一下这个技术。 高速网络的性能的瓶颈和误区提到网络性能，很多人会很自..." />
+  <link rel="canonical" href="https://oilbeater.com/2023/07/24/big-tcp/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="新的网络性能优化技术 —— BIG TCP | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="在翻 Cilium Release Blog 时发现了一个叫 Big TCP 的内核技术，这个技术今年 2 月左右刚被合并到内核。看介绍是专门为 100Gbit 以上的高速网络设计的，在将吞吐量提升 50% 的时候还能大幅降低延迟，于是就去了解了一下这个技术。 高速网络的性能的瓶颈和误区提到网络性能，很多人会很自..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/tso-gro.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="新的网络性能优化技术 —— BIG TCP | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2023/07/24/big-tcp/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="在翻 Cilium Release Blog 时发现了一个叫 Big TCP 的内核技术，这个技术今年 2 月左右刚被合并到内核。看介绍是专门为 100Gbit 以上的高速网络设计的，在将吞吐量提升 50% 的时候还能大幅降低延迟，于是就去了解了一下这个技术。 高速网络的性能的瓶颈和误区提到网络性能，很多人会很自..." />
+  <meta property="og:image" content="https://oilbeater.com/images/tso-gro.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -652,12 +657,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E6%96%B0%E7%9A%84%E7%BD%91%E7%BB%9C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E6%8A%80%E6%9C%AF%20%E2%80%94%E2%80%94%20BIG%20TCP + '&url=' + http%3A%2F%2Foilbeater.com%2F2023%2F07%2F24%2Fbig-tcp%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E6%96%B0%E7%9A%84%E7%BD%91%E7%BB%9C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E6%8A%80%E6%9C%AF%20%E2%80%94%E2%80%94%20BIG%20TCP + '&url=' + https%3A%2F%2Foilbeater.com%2F2023%2F07%2F24%2Fbig-tcp%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2023/07/24/big-tcp/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2023/07/24/big-tcp/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

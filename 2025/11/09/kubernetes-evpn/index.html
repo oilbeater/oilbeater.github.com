@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="目前社区在 Kubernetes 实现网络多租户主流选型是 Kube-OVN 和 ovn-kubernetes，这两个方案本质上都是在物理网络上通过 OVS 和 OVN 的能力构建了一层 Overlay 虚拟网络。这种方案不太关心底层物理网络架构，有着比较好的兼容性，但是双层网络架构也加大了整体架构的复杂度。 最..." />
+  <link rel="canonical" href="https://oilbeater.com/2025/11/09/kubernetes-evpn/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="OpenPERouter：把 EVPN 带入 Kubernetes | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="目前社区在 Kubernetes 实现网络多租户主流选型是 Kube-OVN 和 ovn-kubernetes，这两个方案本质上都是在物理网络上通过 OVS 和 OVN 的能力构建了一层 Overlay 虚拟网络。这种方案不太关心底层物理网络架构，有着比较好的兼容性，但是双层网络架构也加大了整体架构的复杂度。 最..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/ovn-limit.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="OpenPERouter：把 EVPN 带入 Kubernetes | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2025/11/09/kubernetes-evpn/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="目前社区在 Kubernetes 实现网络多租户主流选型是 Kube-OVN 和 ovn-kubernetes，这两个方案本质上都是在物理网络上通过 OVS 和 OVN 的能力构建了一层 Overlay 虚拟网络。这种方案不太关心底层物理网络架构，有着比较好的兼容性，但是双层网络架构也加大了整体架构的复杂度。 最..." />
+  <meta property="og:image" content="https://oilbeater.com/images/ovn-limit.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -664,12 +669,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + OpenPERouter%EF%BC%9A%E6%8A%8A%20EVPN%20%E5%B8%A6%E5%85%A5%20Kubernetes + '&url=' + http%3A%2F%2Foilbeater.com%2F2025%2F11%2F09%2Fkubernetes-evpn%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + OpenPERouter%EF%BC%9A%E6%8A%8A%20EVPN%20%E5%B8%A6%E5%85%A5%20Kubernetes + '&url=' + https%3A%2F%2Foilbeater.com%2F2025%2F11%2F09%2Fkubernetes-evpn%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2025/11/09/kubernetes-evpn/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2025/11/09/kubernetes-evpn/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

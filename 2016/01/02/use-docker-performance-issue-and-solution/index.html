@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="Docker 的出现使开发测试生产环境的统一变得更加容易，然而在使用 docker 搭建这一整套流水线之后，却发现它运行的却不能像丝般润滑，总是感觉没有直接本地开发测试来的效率高。为了能达到一个高效流水般的持续构建，我们来看一下这个过程中 docker 的使用以及 docker 自身存在着哪些问题，我们又该如何克..." />
+  <link rel="canonical" href="https://oilbeater.com/2016/01/02/use-docker-performance-issue-and-solution/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="Docker 持续集成过程中的性能问题及解决方法 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="Docker 的出现使开发测试生产环境的统一变得更加容易，然而在使用 docker 搭建这一整套流水线之后，却发现它运行的却不能像丝般润滑，总是感觉没有直接本地开发测试来的效率高。为了能达到一个高效流水般的持续构建，我们来看一下这个过程中 docker 的使用以及 docker 自身存在着哪些问题，我们又该如何克..." />
+  <meta name="twitter:image" content="http://7xl5hp.com1.z0.glb.clouddn.com/smartcache.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="Docker 持续集成过程中的性能问题及解决方法 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2016/01/02/use-docker-performance-issue-and-solution/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="Docker 的出现使开发测试生产环境的统一变得更加容易，然而在使用 docker 搭建这一整套流水线之后，却发现它运行的却不能像丝般润滑，总是感觉没有直接本地开发测试来的效率高。为了能达到一个高效流水般的持续构建，我们来看一下这个过程中 docker 的使用以及 docker 自身存在着哪些问题，我们又该如何克..." />
+  <meta property="og:image" content="http://7xl5hp.com1.z0.glb.clouddn.com/smartcache.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -698,12 +703,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + Docker%20%E6%8C%81%E7%BB%AD%E9%9B%86%E6%88%90%E8%BF%87%E7%A8%8B%E4%B8%AD%E7%9A%84%E6%80%A7%E8%83%BD%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95 + '&url=' + http%3A%2F%2Foilbeater.com%2F2016%2F01%2F02%2Fuse-docker-performance-issue-and-solution%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + Docker%20%E6%8C%81%E7%BB%AD%E9%9B%86%E6%88%90%E8%BF%87%E7%A8%8B%E4%B8%AD%E7%9A%84%E6%80%A7%E8%83%BD%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95 + '&url=' + https%3A%2F%2Foilbeater.com%2F2016%2F01%2F02%2Fuse-docker-performance-issue-and-solution%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2016/01/02/use-docker-performance-issue-and-solution/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2016/01/02/use-docker-performance-issue-and-solution/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

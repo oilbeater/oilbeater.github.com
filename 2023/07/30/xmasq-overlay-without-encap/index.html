@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="为什么要用 Overlay 网络 容器 Overlay 网络的开销来源 如何解决 Overlay 封装的开销 我的想法 上周在看 Antrea 的会议纪要时，发现了一篇上海交大和 VMware 合作的论文 —— XMasq: Low-Overhead Container Overlay Network Based..." />
+  <link rel="canonical" href="https://oilbeater.com/2023/07/30/xmasq-overlay-without-encap/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="不需要封装的 Overlay 容器网络 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="为什么要用 Overlay 网络 容器 Overlay 网络的开销来源 如何解决 Overlay 封装的开销 我的想法 上周在看 Antrea 的会议纪要时，发现了一篇上海交大和 VMware 合作的论文 —— XMasq: Low-Overhead Container Overlay Network Based..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/container-network-overhead.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="不需要封装的 Overlay 容器网络 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2023/07/30/xmasq-overlay-without-encap/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="为什么要用 Overlay 网络 容器 Overlay 网络的开销来源 如何解决 Overlay 封装的开销 我的想法 上周在看 Antrea 的会议纪要时，发现了一篇上海交大和 VMware 合作的论文 —— XMasq: Low-Overhead Container Overlay Network Based..." />
+  <meta property="og:image" content="https://oilbeater.com/images/container-network-overhead.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -642,12 +647,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E4%B8%8D%E9%9C%80%E8%A6%81%E5%B0%81%E8%A3%85%E7%9A%84%20Overlay%20%E5%AE%B9%E5%99%A8%E7%BD%91%E7%BB%9C + '&url=' + http%3A%2F%2Foilbeater.com%2F2023%2F07%2F30%2Fxmasq-overlay-without-encap%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E4%B8%8D%E9%9C%80%E8%A6%81%E5%B0%81%E8%A3%85%E7%9A%84%20Overlay%20%E5%AE%B9%E5%99%A8%E7%BD%91%E7%BB%9C + '&url=' + https%3A%2F%2Foilbeater.com%2F2023%2F07%2F30%2Fxmasq-overlay-without-encap%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2023/07/30/xmasq-overlay-without-encap/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2023/07/30/xmasq-overlay-without-encap/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

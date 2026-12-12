@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="作为云原生生态的一个开发者，开发中经常碰到的一个需求是要频繁测试应用在 Kubernetes 环境下的运行状态，在 CI 中可能还要快速测试多个不同 Kubernetes 集群的配置，例如单点，高可用，双栈，多集群等等。因此能够低成本的在本地单机环境快速创建管理 Kubernetes 集群就成了一个刚需。本文将介..." />
+  <link rel="canonical" href="https://oilbeater.com/2024/02/22/minikube-vs-kind-vs-k3d/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="minikube，kind 和 k3d 大比拼 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="作为云原生生态的一个开发者，开发中经常碰到的一个需求是要频繁测试应用在 Kubernetes 环境下的运行状态，在 CI 中可能还要快速测试多个不同 Kubernetes 集群的配置，例如单点，高可用，双栈，多集群等等。因此能够低成本的在本地单机环境快速创建管理 Kubernetes 集群就成了一个刚需。本文将介..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/oilbeater.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="minikube，kind 和 k3d 大比拼 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2024/02/22/minikube-vs-kind-vs-k3d/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="作为云原生生态的一个开发者，开发中经常碰到的一个需求是要频繁测试应用在 Kubernetes 环境下的运行状态，在 CI 中可能还要快速测试多个不同 Kubernetes 集群的配置，例如单点，高可用，双栈，多集群等等。因此能够低成本的在本地单机环境快速创建管理 Kubernetes 集群就成了一个刚需。本文将介..." />
+  <meta property="og:image" content="https://oilbeater.com/images/oilbeater.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -696,12 +701,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + minikube%EF%BC%8Ckind%20%E5%92%8C%20k3d%20%E5%A4%A7%E6%AF%94%E6%8B%BC + '&url=' + http%3A%2F%2Foilbeater.com%2F2024%2F02%2F22%2Fminikube-vs-kind-vs-k3d%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + minikube%EF%BC%8Ckind%20%E5%92%8C%20k3d%20%E5%A4%A7%E6%AF%94%E6%8B%BC + '&url=' + https%3A%2F%2Foilbeater.com%2F2024%2F02%2F22%2Fminikube-vs-kind-vs-k3d%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2024/02/22/minikube-vs-kind-vs-k3d/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2024/02/22/minikube-vs-kind-vs-k3d/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

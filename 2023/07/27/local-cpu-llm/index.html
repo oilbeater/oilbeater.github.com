@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="之前觉得大模型在本地运行是个不可能的事情，我甚至没有一块 GPU。但是尝试了一下 llama.cpp 发现几分钟就把 Meta 最新开源的 Llama 2 在 CPU 上运行起来了，速度和质量都还可以接受，很多想法突然就变得可行了。记录一下搭建的过程，希望对感兴趣的人有帮助。 需要的配置尽管不需要 GPU 和加速..." />
+  <link rel="canonical" href="https://oilbeater.com/2023/07/27/local-cpu-llm/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="如何在本地用 CPU 跑大模型 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="之前觉得大模型在本地运行是个不可能的事情，我甚至没有一块 GPU。但是尝试了一下 llama.cpp 发现几分钟就把 Meta 最新开源的 Llama 2 在 CPU 上运行起来了，速度和质量都还可以接受，很多想法突然就变得可行了。记录一下搭建的过程，希望对感兴趣的人有帮助。 需要的配置尽管不需要 GPU 和加速..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/oilbeater.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="如何在本地用 CPU 跑大模型 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2023/07/27/local-cpu-llm/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="之前觉得大模型在本地运行是个不可能的事情，我甚至没有一块 GPU。但是尝试了一下 llama.cpp 发现几分钟就把 Meta 最新开源的 Llama 2 在 CPU 上运行起来了，速度和质量都还可以接受，很多想法突然就变得可行了。记录一下搭建的过程，希望对感兴趣的人有帮助。 需要的配置尽管不需要 GPU 和加速..." />
+  <meta property="og:image" content="https://oilbeater.com/images/oilbeater.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -647,12 +652,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E5%A6%82%E4%BD%95%E5%9C%A8%E6%9C%AC%E5%9C%B0%E7%94%A8%20CPU%20%E8%B7%91%E5%A4%A7%E6%A8%A1%E5%9E%8B + '&url=' + http%3A%2F%2Foilbeater.com%2F2023%2F07%2F27%2Flocal-cpu-llm%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + %E5%A6%82%E4%BD%95%E5%9C%A8%E6%9C%AC%E5%9C%B0%E7%94%A8%20CPU%20%E8%B7%91%E5%A4%A7%E6%A8%A1%E5%9E%8B + '&url=' + https%3A%2F%2Foilbeater.com%2F2023%2F07%2F27%2Flocal-cpu-llm%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2023/07/27/local-cpu-llm/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2023/07/27/local-cpu-llm/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

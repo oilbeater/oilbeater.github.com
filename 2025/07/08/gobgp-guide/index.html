@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="在做 MetalLB 和 Calico 的一些测试时需要验证 BGP 相关的功能，然而每次测试要去联系运维团队配合网络变更是不太现实的，并且大多数情况我们只要验证 BGP 信息正常交换就可以了，不需要真的去改变物理网络。于是就找到了 GoBGP 这个软件路由器进行模拟。 GoBGP 本身有着很复杂的配置，但是如果..." />
+  <link rel="canonical" href="https://oilbeater.com/2025/07/08/gobgp-guide/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="GoBGP 快速上手 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="在做 MetalLB 和 Calico 的一些测试时需要验证 BGP 相关的功能，然而每次测试要去联系运维团队配合网络变更是不太现实的，并且大多数情况我们只要验证 BGP 信息正常交换就可以了，不需要真的去改变物理网络。于是就找到了 GoBGP 这个软件路由器进行模拟。 GoBGP 本身有着很复杂的配置，但是如果..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/oilbeater.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="GoBGP 快速上手 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2025/07/08/gobgp-guide/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="在做 MetalLB 和 Calico 的一些测试时需要验证 BGP 相关的功能，然而每次测试要去联系运维团队配合网络变更是不太现实的，并且大多数情况我们只要验证 BGP 信息正常交换就可以了，不需要真的去改变物理网络。于是就找到了 GoBGP 这个软件路由器进行模拟。 GoBGP 本身有着很复杂的配置，但是如果..." />
+  <meta property="og:image" content="https://oilbeater.com/images/oilbeater.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -649,12 +654,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + GoBGP%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B + '&url=' + http%3A%2F%2Foilbeater.com%2F2025%2F07%2F08%2Fgobgp-guide%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + GoBGP%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B + '&url=' + https%3A%2F%2Foilbeater.com%2F2025%2F07%2F08%2Fgobgp-guide%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2025/07/08/gobgp-guide/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2025/07/08/gobgp-guide/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="Google 使用的技术一般都自带光环，吸引程序员的注意，基础设施方面的东西就更是如此，年初 Google 发布了篇论文介绍内部的负载均衡器的实现，让我们有机会一睹可能是全球最好的负载均衡器。 通常情况下的负载均衡要在灵活性和性能之间做权衡，用户态软件层面有 Haproxy 和 Nginx 这样的老牌负载均衡软件..." />
+  <link rel="canonical" href="https://oilbeater.com/2016/11/21/google-loadbalancert/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="Google 是如何做负载均衡的？ | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="Google 使用的技术一般都自带光环，吸引程序员的注意，基础设施方面的东西就更是如此，年初 Google 发布了篇论文介绍内部的负载均衡器的实现，让我们有机会一睹可能是全球最好的负载均衡器。 通常情况下的负载均衡要在灵活性和性能之间做权衡，用户态软件层面有 Haproxy 和 Nginx 这样的老牌负载均衡软件..." />
+  <meta name="twitter:image" content="http://7xl5hp.com1.z0.glb.clouddn.com/lb-overview.jpeg" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="Google 是如何做负载均衡的？ | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2016/11/21/google-loadbalancert/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="Google 使用的技术一般都自带光环，吸引程序员的注意，基础设施方面的东西就更是如此，年初 Google 发布了篇论文介绍内部的负载均衡器的实现，让我们有机会一睹可能是全球最好的负载均衡器。 通常情况下的负载均衡要在灵活性和性能之间做权衡，用户态软件层面有 Haproxy 和 Nginx 这样的老牌负载均衡软件..." />
+  <meta property="og:image" content="http://7xl5hp.com1.z0.glb.clouddn.com/lb-overview.jpeg" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -210,8 +215,8 @@
                 </span>
                 
                 <span class="span--tag mr-8">
-                  <a href="/tags/LB/" title="LB">
-                    #LB
+                  <a href="/tags/%E7%AE%97%E6%B3%95/" title="算法">
+                    #算法
                   </a>
                 </span>
                 
@@ -222,8 +227,8 @@
                 </span>
                 
                 <span class="span--tag mr-8">
-                  <a href="/tags/%E7%AE%97%E6%B3%95/" title="算法">
-                    #算法
+                  <a href="/tags/LB/" title="LB">
+                    #LB
                   </a>
                 </span>
                 
@@ -285,8 +290,8 @@
                     </span>
                     
                     <span class="span--tag mr-8">
-                      <a href="/tags/LB/" title="LB">
-                        #LB
+                      <a href="/tags/%E7%AE%97%E6%B3%95/" title="算法">
+                        #算法
                       </a>
                     </span>
                     
@@ -297,8 +302,8 @@
                     </span>
                     
                     <span class="span--tag mr-8">
-                      <a href="/tags/%E7%AE%97%E6%B3%95/" title="算法">
-                        #算法
+                      <a href="/tags/LB/" title="LB">
+                        #LB
                       </a>
                     </span>
                     
@@ -669,12 +674,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + Google%20%E6%98%AF%E5%A6%82%E4%BD%95%E5%81%9A%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1%E7%9A%84%EF%BC%9F + '&url=' + http%3A%2F%2Foilbeater.com%2F2016%2F11%2F21%2Fgoogle-loadbalancert%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + Google%20%E6%98%AF%E5%A6%82%E4%BD%95%E5%81%9A%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1%E7%9A%84%EF%BC%9F + '&url=' + https%3A%2F%2Foilbeater.com%2F2016%2F11%2F21%2Fgoogle-loadbalancert%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2016/11/21/google-loadbalancert/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2016/11/21/google-loadbalancert/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

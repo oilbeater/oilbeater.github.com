@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="管道是linux提供的一种常见的进程通信工具，也是很多shell命令能够灵活组合产生强大用途的一个重要工具。本文就八卦一下它是怎么实现的。" />
+  <link rel="canonical" href="https://oilbeater.com/2012/05/29/linux_pipe/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="linux管道机制简介 | Oilbeater 的自习室" />
   <meta name="twitter:description" content="管道是linux提供的一种常见的进程通信工具，也是很多shell命令能够灵活组合产生强大用途的一个重要工具。本文就八卦一下它是怎么实现的。" />
+  <meta name="twitter:image" content="http://lh4.googleusercontent.com/-rKXoItZdeME/T8TMQ1hwu-I/AAAAAAAAARM/ERbFu9BqHb0/s470/pipe.gif" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="linux管道机制简介 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
+  <meta property="og:url" content="https://oilbeater.com/2012/05/29/linux_pipe/" />
+  <meta property="og:locale" content="zh_CN" />
   <meta property="og:description" content="管道是linux提供的一种常见的进程通信工具，也是很多shell命令能够灵活组合产生强大用途的一个重要工具。本文就八卦一下它是怎么实现的。" />
+  <meta property="og:image" content="http://lh4.googleusercontent.com/-rKXoItZdeME/T8TMQ1hwu-I/AAAAAAAAARM/ERbFu9BqHb0/s470/pipe.gif" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -645,12 +650,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + linux%E7%AE%A1%E9%81%93%E6%9C%BA%E5%88%B6%E7%AE%80%E4%BB%8B + '&url=' + http%3A%2F%2Foilbeater.com%2F2012%2F05%2F29%2Flinux_pipe%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + linux%E7%AE%A1%E9%81%93%E6%9C%BA%E5%88%B6%E7%AE%80%E4%BB%8B + '&url=' + https%3A%2F%2Foilbeater.com%2F2012%2F05%2F29%2Flinux_pipe%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2012/05/29/linux_pipe/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2012/05/29/linux_pipe/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

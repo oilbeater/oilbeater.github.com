@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="随着企业的业务规模不断扩大，Kubernetes 的使用也从单集群逐步扩展到多集群部署。多集群环境下，集群之间的通信成为一个重要的研究课题。本文将介绍五种跨 Kubernetes 集群通信的方案的基本原理，优点及其局限性。 1. Underlay 网络这类网络插件包括 macvlan&amp;#x2F;ipvlan&amp;#x..." />
+  <link rel="canonical" href="https://oilbeater.com/2024/05/24/5-way-kubernetes-multcluster-communication/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="Kubernetes 多集群通信的五种方案 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="随着企业的业务规模不断扩大，Kubernetes 的使用也从单集群逐步扩展到多集群部署。多集群环境下，集群之间的通信成为一个重要的研究课题。本文将介绍五种跨 Kubernetes 集群通信的方案的基本原理，优点及其局限性。 1. Underlay 网络这类网络插件包括 macvlan&amp;#x2F;ipvlan&amp;#x..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/oilbeater.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="Kubernetes 多集群通信的五种方案 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2024/05/24/5-way-kubernetes-multcluster-communication/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="随着企业的业务规模不断扩大，Kubernetes 的使用也从单集群逐步扩展到多集群部署。多集群环境下，集群之间的通信成为一个重要的研究课题。本文将介绍五种跨 Kubernetes 集群通信的方案的基本原理，优点及其局限性。 1. Underlay 网络这类网络插件包括 macvlan&amp;#x2F;ipvlan&amp;#x..." />
+  <meta property="og:image" content="https://oilbeater.com/images/oilbeater.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -703,12 +708,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + Kubernetes%20%E5%A4%9A%E9%9B%86%E7%BE%A4%E9%80%9A%E4%BF%A1%E7%9A%84%E4%BA%94%E7%A7%8D%E6%96%B9%E6%A1%88 + '&url=' + http%3A%2F%2Foilbeater.com%2F2024%2F05%2F24%2F5-way-kubernetes-multcluster-communication%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + Kubernetes%20%E5%A4%9A%E9%9B%86%E7%BE%A4%E9%80%9A%E4%BF%A1%E7%9A%84%E4%BA%94%E7%A7%8D%E6%96%B9%E6%A1%88 + '&url=' + https%3A%2F%2Foilbeater.com%2F2024%2F05%2F24%2F5-way-kubernetes-multcluster-communication%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2024/05/24/5-way-kubernetes-multcluster-communication/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2024/05/24/5-way-kubernetes-multcluster-communication/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         

@@ -6,19 +6,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="keywords" content="" />
   <meta name="author" content="Oilbeater" />
-  <meta name="description" content="" />
+  
+  <meta name="description" content="Kimi K3 发布时提到了 LatentMoE，恰巧最近在看 CS336 的时候也了解到了 LatentMoE。当时初看的时候就感觉这是一个很适合扩展模型规模的方法，现在看到它在 K3 这个 2.8T 参数量级的模型落地了。 MoE 的问题MoE 的最初理念是通过更好的稀疏性降低训练和推理的计算量，本质上是一个..." />
+  <link rel="canonical" href="https://oilbeater.com/2026/07/17/latent-moe/" />
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="Oilbeater 的自习室" />
-  <meta name="twitter:creator" content="@Oilbeater">
+  <meta name="twitter:creator" content="@Oilbeater" />
   <meta name="twitter:title" content="LatentMoE：Kimi K3 背后的 MoE 高效变体 | Oilbeater 的自习室" />
-  <meta name="twitter:description" content="" />
+  <meta name="twitter:description" content="Kimi K3 发布时提到了 LatentMoE，恰巧最近在看 CS336 的时候也了解到了 LatentMoE。当时初看的时候就感觉这是一个很适合扩展模型规模的方法，现在看到它在 K3 这个 2.8T 参数量级的模型落地了。 MoE 的问题MoE 的最初理念是通过更好的稀疏性降低训练和推理的计算量，本质上是一个..." />
+  <meta name="twitter:image" content="https://oilbeater.com/images/latent-moe-architecture.png" />
 
-  <meta property="og:site_name" content="Oilbeater 的自习室">
+  <meta property="og:site_name" content="Oilbeater 的自习室" />
   <meta property="og:title" content="LatentMoE：Kimi K3 背后的 MoE 高效变体 | Oilbeater 的自习室" />
   <meta property="og:type" content="article" />
-  <meta property="og:locale" content="zh-CN" />
-  <meta property="og:description" content="" />
+  <meta property="og:url" content="https://oilbeater.com/2026/07/17/latent-moe/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:description" content="Kimi K3 发布时提到了 LatentMoE，恰巧最近在看 CS336 的时候也了解到了 LatentMoE。当时初看的时候就感觉这是一个很适合扩展模型规模的方法，现在看到它在 K3 这个 2.8T 参数量级的模型落地了。 MoE 的问题MoE 的最初理念是通过更好的稀疏性降低训练和推理的计算量，本质上是一个..." />
+  <meta property="og:image" content="https://oilbeater.com/images/latent-moe-architecture.png" />
 
   <meta name="google-adsense-account" content="ca-pub-9141929305076734">
   
@@ -633,12 +638,12 @@
       </a>
       <div class="share-content hidden">
         
-          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + LatentMoE%EF%BC%9AKimi%20K3%20%E8%83%8C%E5%90%8E%E7%9A%84%20MoE%20%E9%AB%98%E6%95%88%E5%8F%98%E4%BD%93 + '&url=' + http%3A%2F%2Foilbeater.com%2F2026%2F07%2F17%2Flatent-moe%2F + '" target="_blank" title="Twitter">
+          <a class="share-item" href="https://twitter.com/intent/tweet?text=' + LatentMoE%EF%BC%9AKimi%20K3%20%E8%83%8C%E5%90%8E%E7%9A%84%20MoE%20%E9%AB%98%E6%95%88%E5%8F%98%E4%BD%93 + '&url=' + https%3A%2F%2Foilbeater.com%2F2026%2F07%2F17%2Flatent-moe%2F + '" target="_blank" title="Twitter">
             <i class="iconfont icon-twitter"></i>
           </a>
         
         
-          <a class="share-item" href="https://www.facebook.com/sharer.php?u=http://oilbeater.com/2026/07/17/latent-moe/" target="_blank" title="Facebook">
+          <a class="share-item" href="https://www.facebook.com/sharer.php?u=https://oilbeater.com/2026/07/17/latent-moe/" target="_blank" title="Facebook">
             <i class="iconfont icon-facebooksquare"></i>
           </a>
         
